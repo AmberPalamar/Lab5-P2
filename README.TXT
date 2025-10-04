@@ -27,3 +27,9 @@ Then start describing your problem by typing in the terminal window.
 
 The purpose of this project is to demonstrate and study library classes, such 
 as ArrayList, HashMap, HashSet, and Random.
+
+
+Answers:
+34. The difference is that Hashsets do nop store duplicates while ArrayLists do.
+35. Arraylist will be returned in order while Hashset does not return in any specific order.
+36
